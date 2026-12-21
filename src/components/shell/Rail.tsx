@@ -24,11 +24,11 @@ export function Rail({ current }: { current: PageHref | null }) {
   return (
     <aside
       aria-label="Your car"
-      className="sticky top-0 z-10 border-b border-white/[0.06] bg-rail/95 backdrop-blur-md lg:h-dvh lg:border-r lg:border-b-0 lg:bg-rail"
+      className="retro-rail sticky top-0 z-10 border-b border-white/[0.06] bg-rail/95 backdrop-blur-md lg:h-dvh lg:border-r lg:border-b-0 lg:bg-rail"
     >
       <div className="flex h-full flex-col gap-6 pt-[max(0.75rem,env(safe-area-inset-top))] pr-[max(1rem,env(safe-area-inset-right))] pb-3 pl-[max(1rem,env(safe-area-inset-left))] lg:p-6">
         <div className="flex items-baseline justify-between gap-3">
-          <Link href="/" className="font-mono text-[11px] tracking-[0.14em] uppercase">
+          <Link href="/" className="retro-wordmark font-mono text-[11px] tracking-[0.14em] uppercase">
             GloveBox
           </Link>
           {dashboard && (

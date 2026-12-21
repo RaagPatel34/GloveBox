@@ -27,18 +27,29 @@ cp .env.example .env.local
 npm run dev
 ```
 
-Open http://localhost:3000. Choose **Add my car** or **Load demo car**. The app has four pages:
+Open http://localhost:3000. Choose **Add my car** or **Load demo car**. The app has five pages:
 
 | Route | Page | What lives there |
 | --- | --- | --- |
 | `/` | Dashboard | The next thing your car needs, the drive review and its suggestions, everything else coming up, the weather check |
 | `/log` | Service log | Service history, record a service, update the odometer, mileage forecast |
 | `/trips` | Trips | Trip agent, route planner with map, and the gas-detour calculator |
+| `/diy` | DIY glovebox | Three curated guides: tire pressure, wiper blade replacement and cabin-filter inspection |
 | `/car` | Car & settings | Add or replace your car, intervals and sources, backup and restore, copy to the cloud garage, AI status |
 
 On a desktop the car, its odometer and its status counts stay in a rail on the left; on a phone they fold into a top strip with a tab bar at the bottom. Core features work without credentials; optional EPA lookup requires network access. Sample suggestions run locally in the browser.
 
 For a fast walkthrough, load the demo, try the dirt-road command, apply a reminder, then use the gas-detour example. Example prices are illustrative. Try a $20/hour time value and see the detour verdict change.
+
+## Retro garage and DIY guides
+
+Updated December 21, 2026 · issues [#45](https://github.com/RaagPatel34/GloveBox/issues/45) and [#46](https://github.com/RaagPatel34/GloveBox/issues/46).
+
+The garage uses warm instrument panels, raised controls and a cream glovebox drawer built with CSS and SVG. Open the drawer on the dashboard or visit **DIY** for three source-linked checklists. They work without a saved car or an AI key. Each guide explains scope, tools, preparation, stop conditions and final verification. Confirm the instructions apply to your exact vehicle before checking off steps. These are general checklists, not vehicle-specific fitment or diagnosis.
+
+Progress is separate for each guide and temporary in the current browser tab. Reload or Reset clears it; navigation may retain it while Next.js keeps the page mounted. Closing and reopening the drawer retains progress. Changing the saved vehicle clears it. Reading or completing a checklist never logs a service or changes a reminder. Record any actual completed work separately in Service log.
+
+Sources: NHTSA TireWise, Bosch connector diagrams, AAA car-care guidance and FRAM cabin-filter guidance. The illustrations are decorative, not installation diagrams. Reduced motion disables drawer and hover movement. See [design notes](DESIGN.md).
 
 ## Real maintenance records
 

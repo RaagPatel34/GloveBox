@@ -30,7 +30,7 @@ Plain code does the math; the model does the reasoning. Every number (odometer e
 
 ## Capabilities and Constraints
 
-- Four areas: Dashboard (car health), Service log (history, odometer, mileage forecast), Trips (route, fuel cost, gas-detour verdict), Car & settings (car setup, intervals and sources, backup and restore, cloud copy).
+- Five areas: DIY glovebox (curated, general maintenance checklists), Dashboard (car health), Service log (history, odometer, mileage forecast), Trips (route, fuel cost, gas-detour verdict), Car & settings (car setup, intervals and sources, backup and restore, cloud copy).
 - Item statuses: Overdue, Due soon, On track, History needed (unknown).
 - Out of scope: logins, notifications, metric units, native apps, EV charging, live GPS.
 - Next.js 16 / React 19 / Tailwind 4, deployed on Vercel.

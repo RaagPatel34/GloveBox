@@ -1,5 +1,17 @@
 # GitHub issue status
 
+Updated: December 21, 2026. The new work below is on `codex/retro-diy`, not merged.
+
+## Retro and DIY work
+
+- [#45](https://github.com/RaagPatel34/GloveBox/issues/45): tactile retro shell, cream glovebox drawer, CSS/SVG component illustrations, mobile navigation and reduced-motion support.
+- [#46](https://github.com/RaagPatel34/GloveBox/issues/46): curated tire-pressure, wiper-blade and cabin-filter guides, source links, manual applicability check, independent page-local step checklists and stop conditions. No AI or service-history writes.
+- Branch starts from main `6e2796d`. The user explicitly requested these related issues together on a separate branch. No push or merge to main.
+
+## Historical integration snapshot
+
+The following integration statuses are preserved from October 29, 2026; they have not been re-audited for this visual/DIY change.
+
 Snapshot: October 29, 2026, taken from `origin/main` at `6b72f36` (PR #40) and the live issue and PR lists. GitHub Issues remain the delivery tracker; this page summarizes them. It replaces the October 24 acceptance audit, which described a feature branch that has since merged.
 
 "Merged" means the code is on `main` with CI passing. It does not mean a provider-backed feature has been accepted on a hosted deployment with real keys. The right-hand column says what is still unproven.

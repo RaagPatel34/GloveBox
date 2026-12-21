@@ -10,9 +10,9 @@ export function EmptyGarage() {
   const { ready, loadDemo } = useGarage();
   if (!ready) return <p className="py-16 text-center text-muted">Opening your garage…</p>;
   return (
-    <section aria-labelledby="empty-h" className="mx-auto flex max-w-md flex-col items-center py-12 text-center">
+    <section aria-labelledby="empty-h" className="mx-auto flex retro-welcome max-w-md flex-col items-center py-12 text-center">
       <CarArt />
-      <h1 id="empty-h" className="mt-8 text-3xl font-medium tracking-tight">Meet your next co-pilot.</h1>
+      <h1 id="empty-h" className="mt-8 text-3xl font-medium tracking-tight">Good care never gets old.</h1>
       <p className="mt-3 text-muted">
         Try a sample Civic with a few things on its to-do list. No account or API key needed for sample mode.
       </p>
