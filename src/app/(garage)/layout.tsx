@@ -24,7 +24,7 @@ export default function GarageLayout({ children }: LayoutProps<"/">) {
 
   return (
     <GarageProvider>
-      <div className="app-shell min-h-dvh lg:grid lg:grid-cols-[288px_1fr]">
+      <div className="app-shell retro-shell min-h-dvh lg:grid lg:grid-cols-[288px_1fr]">
         <Rail current={current} />
         <main className="mx-auto w-full max-w-5xl pt-6 pr-[max(1rem,env(safe-area-inset-right))] pb-28 pl-[max(1rem,env(safe-area-inset-left))] sm:px-8 lg:pt-10 lg:pb-12">
           <StorageError />

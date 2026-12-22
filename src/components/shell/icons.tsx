@@ -72,3 +72,7 @@ export function ExternalIcon(props: IconProps) {
     </svg>
   );
 }
+
+export function ManualIcon(props: IconProps) {
+  return <svg {...base(props)}><path d="M10 5C7 3 4 3 2 4v12c3-1 5-1 8 1 3-2 5-2 8-1V4c-2-1-5-1-8 1ZM10 5v12"/><path d="M5 7h2M13 7h2M5 10h2M13 10h2"/></svg>;
+}

@@ -1,5 +1,6 @@
 "use client";
 
+import { DiyGlovebox } from '@/components/diy/DiyGlovebox';
 import { useState } from "react";
 import { ConditionsPanel } from "@/components/conditions-panel";
 import { ComingUp } from "@/components/dashboard/ComingUp";
@@ -15,11 +16,12 @@ export default function DashboardPage() {
   const dashboard = useDashboard();
   // Items an applied suggestion just moved; their tiles read "Changed" until noticed.
   const [changed, setChanged] = useState<string[]>([]);
-  if (!garage || !dashboard) return <EmptyGarage />;
+  if (!garage || !dashboard) return <div className="space-y-8"><EmptyGarage /><DiyGlovebox /></div>;
   const [next, ...rest] = dashboard.items;
   return (
     <div className="space-y-8">
       {next ? <NextUp item={next} /> : <h1 className="text-2xl font-medium tracking-tight">Dashboard</h1>}
+      <DiyGlovebox />
       <DriveReview
         proposals={dashboard.proposals}
         onReview={() => setChanged([])}
